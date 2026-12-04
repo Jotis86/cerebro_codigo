@@ -1,4 +1,4 @@
-<a href="https://cerebrocodigo.vercel.app"><img src="public/og.png" alt="Cerebro y Código: mira cómo piensa la IA por dentro" /></a>
+<a href="https://cerebrocodigo.vercel.app"><img src="public/og.png" width="100%" alt="Cerebro y Código: mira cómo piensa la IA por dentro" /></a>
 
 # Cerebro y Código
 
@@ -13,7 +13,7 @@ Tres lecciones interactivas para entender la IA por dentro, con gráficos que pu
 
 | [LLM](https://cerebrocodigo.vercel.app/lecciones/llm) | [RAG](https://cerebrocodigo.vercel.app/lecciones/rag) | [Machine learning](https://cerebrocodigo.vercel.app/lecciones/machine-learning) |
 |:---:|:---:|:---:|
-| ![A qué palabras atiende el modelo](docs/llm.png) | ![Qué textos encuentra el buscador](docs/rag.png) | ![Cuánto se equivoca una recta](docs/machine-learning.png) |
+| <img src="docs/leccion-llm.png" width="250" alt="A qué palabras atiende el modelo" /> | <img src="docs/leccion-rag.png" width="250" alt="Qué textos encuentra el buscador" /> | <img src="docs/leccion-machine-learning.png" width="250" alt="Cuánto se equivoca una recta" /> |
 | Cómo decide la siguiente palabra | Cómo funciona y por qué falla | Del dato al modelo |
 
 ## Cómo está hecho
@@ -26,7 +26,7 @@ Tres lecciones interactivas para entender la IA por dentro, con gráficos que pu
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
 
 - **Datos de un modelo real.** Se ejecutó Qwen 2.5 una vez y se guardó lo que hace por dentro. La web no necesita servidor.
-- **Búsquedas medidas.** Con las mismas 19 preguntas, buscar por palabras acierta 5 y buscar por significado, 17.
+- **Búsquedas medidas.** De 19 preguntas, buscar por palabras encuentra la respuesta en 5 y buscar por significado, en 17.
 - **Python en el navegador.** Los ejercicios se ejecutan con Pyodide, sin enviar nada a ningún sitio.
 - **Una función descartada.** Hubo un buscador sobre tu propio texto. Se quitó porque obligaba a descargar 135 MB.
 
