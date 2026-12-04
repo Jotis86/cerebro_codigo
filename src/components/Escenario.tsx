@@ -6,7 +6,7 @@ import RetoPython, { type Reto } from './RetoPython';
 import './Escenario.css';
 
 export interface Paso { cap?: string; // abre capítulo
-  corto: string; titulo: string; texto: string[]; idea?: string; ejemplo?: string; quiz?: Pregunta; fijo?: boolean }
+  corto: string; titulo: string; texto: string[]; idea?: string; ejemplo?: string; quiz?: Pregunta; fig?: string }
 export interface Escena {
   paso: number;
   v: number; // paso que se está dibujando
@@ -14,6 +14,7 @@ export interface Escena {
   c: boolean; // versión compacta, para móvil
   W: number; H: number; escala: number;
   desenlace: () => void;
+  tirada: number; // cambia al repetir la animación
 }
 export type Caja = { x: number; y: number; w: number; h: number; modo?: string; op?: number };
 export const caja = (c: Caja, i = 0): CSSProperties => ({
@@ -50,7 +51,8 @@ export default function Escenario({ pasos, movil, esperas = [], reto, ampliar, a
     setPaso(n);
     history.replaceState(null, '', `#paso-${n}`);
   }, [paso, N]);
-  const repetir = useCallback(() => { entrar.current?.(paso); setFase(0); setTirada((t) => t + 1); }, [paso]);
+  // Un gráfico se vuelve a montar; una escena parte de cómo acabó la página anterior.
+  const repetir = useCallback(() => { entrar.current?.(paso); if (!pasos[paso - 1].fig) setFase(0); setTirada((t) => t + 1); }, [paso, pasos]);
 
   useEffect(() => {
     const leerEnlace = () => { const n = Number(location.hash.match(/^#paso-(\d+)$/)?.[1]); if (n >= 1 && n <= N) setPaso(n); };
@@ -78,7 +80,7 @@ export default function Escenario({ pasos, movil, esperas = [], reto, ampliar, a
       if (e.metaKey || e.ctrlKey || e.altKey || (e.target as HTMLElement).closest('input,textarea,[contenteditable="true"]')) return;
       if (e.key === 'ArrowRight') ir(paso + 1);
       else if (e.key === 'ArrowLeft') ir(paso - 1);
-      else if (e.key.toLowerCase() === 'r' && !p.fijo) repetir();
+      else if (e.key.toLowerCase() === 'r' && paso < N) repetir();
     };
     addEventListener('keydown', tecla);
     return () => removeEventListener('keydown', tecla);
@@ -88,7 +90,7 @@ export default function Escenario({ pasos, movil, esperas = [], reto, ampliar, a
   const W = c ? movil.w : 880;
   const H = c ? movil.h : Math.round(Math.min(760, Math.max(580, (W * medida.h) / medida.w))); // aprovecha el alto disponible
   const escala = Math.min(medida.w / W, medida.h / H);
-  const e: Escena = { paso, v: fase === 0 ? paso - 1 : paso, fin: fase !== 1, c, W, H, escala, desenlace: () => setFase(2) };
+  const e: Escena = { paso, v: fase === 0 ? paso - 1 : paso, fin: fase !== 1, c, W, H, escala, desenlace: () => setFase(2), tirada };
 
   return (
     <div className="esc" style={{ '--movil': `${movil.w} / ${movil.h}` } as CSSProperties}>
@@ -114,17 +116,18 @@ export default function Escenario({ pasos, movil, esperas = [], reto, ampliar, a
 
       <aside className="esc-texto">
         <div className="esc-leer" key={paso} tabIndex={0} role="region" aria-label="Explicación">
-          <p className="suave esc-cuenta">{cap >= 0 ? `Capítulo ${cap + 1}, página ${paso - caps[cap].ini + 1} de ${caps[cap].fin - caps[cap].ini + 1}` : `Paso ${paso} de ${N}`}{!p.fijo && <button type="button" className="enlace-texto" onClick={repetir}>Repetir animación</button>}</p>
+          <p className="suave esc-cuenta">{cap >= 0 ? `Capítulo ${cap + 1}, página ${paso - caps[cap].ini + 1} de ${caps[cap].fin - caps[cap].ini + 1}` : `Paso ${paso} de ${N}`}</p>
           <h2>{p.titulo}</h2>
           {p.texto.map((t) => <p key={t}><Texto>{t}</Texto></p>)}
           {p.idea && <p className="esc-idea"><Texto>{p.idea}</Texto></p>}
-          {p.ejemplo && <p className="esc-ejemplo"><b>Por ejemplo</b><Texto>{p.ejemplo}</Texto></p>}
+          {p.ejemplo && <p className="esc-ejemplo"><b>Por ejemplo:</b> <Texto>{p.ejemplo}</Texto></p>}
           {panel?.(e)}
           {p.quiz && <div className="esc-quiz"><Quiz q={p.quiz} /></div>}
           {paso === N && <><h3>Para ampliar</h3><ul className="esc-ampliar">{ampliar.map((a) => <li key={a.url}><a href={a.url}>{a.nombre}</a>. {a.desc}</li>)}</ul></>}
         </div>
         <div className="esc-nav">
           <button type="button" className="atras" onClick={() => ir(paso - 1)} disabled={paso === 1}>Atrás</button>
+          {paso < N && <button type="button" className="atras" onClick={repetir} aria-label="Repetir animación" title="Repetir animación (R)"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M15.8 6.2A7 7 0 1 0 17 10M16.5 2.5v4h-4" /></svg>Repetir</button>}
           {paso < N ? <button type="button" className="boton" onClick={() => ir(paso + 1)}>Siguiente</button> : <a className="boton" href="/#lecciones">Más lecciones</a>}
         </div>
       </aside>

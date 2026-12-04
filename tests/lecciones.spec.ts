@@ -33,6 +33,16 @@ for (const leccion of lecciones) for (const [nombre, width, height] of [['escrit
   });
 }
 
+test('la animación se puede repetir en cada página', async ({ page }) => {
+  await page.goto('/lecciones/llm/');
+  for (let i = 0; i < 12; i++) {
+    const titulo = await page.locator('.esc-leer h2').innerText();
+    await page.getByRole('button', { name: 'Repetir animación' }).click();
+    await expect(page.locator('.esc-leer h2')).toHaveText(titulo);
+    await page.locator('.esc-nav button.boton').click();
+  }
+});
+
 test('el reto de código corrige bien', async ({ page }) => {
   await page.goto('/lecciones/rag/');
   await page.getByRole('button', { name: /^Capítulo 5/ }).click();

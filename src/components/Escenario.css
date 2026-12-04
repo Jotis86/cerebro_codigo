@@ -30,7 +30,7 @@
 .esc-leer h2 { font-size: 1.9rem; margin-top: -.5rem; }
 .esc-cuenta { display: flex; justify-content: space-between; align-items: center; }
 .esc-cuenta .esc-ejemplo { padding: 1rem 1.2rem; border-radius: 20px; background: var(--superficie); }
-.esc-ejemplo b { display: block; font: 800 1rem var(--display); margin-bottom: .2rem; }
+.esc-ejemplo b { font-weight: 800; }
 .esc-quiz { margin-top: .6rem; }
 .enlace-texto { padding: 0; }
 .esc-leer h2 { text-wrap: balance; }
@@ -38,8 +38,11 @@
 .esc-idea { padding: 1rem 1.2rem; border-radius: 20px; background: var(--amarillo); color: var(--noche); font-weight: 500; }
 .enlace-texto { align-self: start; padding: .4rem 0; border: 0; background: none; color: var(--acento); text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
 .esc-ampliar { padding-left: 1.2rem; display: grid; gap: .4rem; }
-.esc-nav { display: grid; grid-template-columns: auto 1fr; gap: .7rem; padding: .8rem 0 6px; background: var(--bg); }
-.atras { padding: 0 1.2rem; border: 2px solid var(--linea); border-radius: 16px; background: none; font: 700 1.05rem var(--display); cursor: pointer; }
+.esc-nav { display: flex; gap: .7rem; padding: .8rem 0 6px; background: var(--bg); }
+.esc-nav .boton { flex: 1; }
+.atras svg { width: 1.15rem; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.atras:hover:enabled { border-color: currentColor; }
+.atras { display: flex; align-items: center; gap: .45rem; padding: 0 1rem; border: 2px solid var(--linea); border-radius: 16px; background: none; font: 700 1.05rem var(--display); cursor: pointer; }
 .atras:disabled { opacity: .4; cursor: default; }
 
 .esc-controles { display: grid; gap: .9rem; }
@@ -76,4 +79,4 @@
   .esc-leer > p:not(.esc-cuenta), .esc-leer > .quiz, .esc-leer > .esc-quiz { order: 2; }
   .esc-nav { position: sticky; bottom: 0; padding-bottom: 1rem; }
 }
-@media (prefers-reduced-motion: reduce) { .esc-lienzo *, .esc-lienzo > div, .esc-lienzo > svg, .esc-lienzo > p { transition: none !important; } }
+@media (prefers-reduced-motion: reduce) { .esc-lienzo *, .esc-lienzo > div, .esc-lienzo > svg, .esc-lienzo > p { transition: none !important; animation: none !important; } }
