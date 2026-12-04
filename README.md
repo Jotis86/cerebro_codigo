@@ -28,11 +28,11 @@ Tres lecciones interactivas para entender la IA por dentro, con gráficos que pu
 Web estática sin backend. El modelo se ejecuta una vez, fuera de la web, y sus resultados se guardan como JSON.
 
 ```mermaid
-flowchart LR
-  Q["Qwen 2.5 1.5B"] --> S["scripts/llm_datos.py"] --> J[("src/data/*.json")]
-  R["19 preguntas"] --> E["scripts/rag-examen.mjs"] --> J
-  J --> A["Astro build"] --> H["HTML estático + islas React"]
-  H <--> W["Web Worker: Pyodide"]
+flowchart TB
+  Q["Qwen 2.5 1.5B"] -->|llm_datos.py| J[("src/data/*.json")]
+  R["19 preguntas"] -->|rag-examen.mjs| J
+  J -->|Astro build| H["HTML estático + islas React"]
+  H <--> W["Web Worker con Pyodide"]
 ```
 
 | Ruta | Qué hace |
