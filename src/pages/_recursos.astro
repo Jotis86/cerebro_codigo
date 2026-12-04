@@ -1,0 +1,67 @@
+---
+import Base from '../layouts/Base.astro';
+import { recursos, temasRecurso, tiposRecurso } from '../data/recursos';
+const normal = (s: string) => s.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '');
+const color = { Programación: 'amarillo', Datos: 'menta', Visualización: 'lila', IA: 'coral', Desarrollo: 'menta', Carrera: 'amarillo' };
+---
+<Base titulo="Recursos" descripcion="Cursos, herramientas y datos públicos para aprender programación, datos e IA.">
+  <header class="apertura"><div class="ancho"><div><h1>Recursos para seguir</h1><p>Cursos, prácticas y herramientas de otras webs, elegidos uno a uno.</p></div></div></header>
+  <div class="ancho">
+    <form id="filtros" role="search">
+      <label class="busca"><span class="oculto">Buscar recursos</span><input id="q" type="search" placeholder="Busca «sql», «git», «gráficos»…" autocomplete="off" /></label>
+      <label><span class="oculto">Tipo</span><select id="tipo"><option value="">Todos los tipos</option>{tiposRecurso.map((t) => <option>{t}</option>)}</select></label>
+      <label class="check"><input id="es" type="checkbox" /> Solo en español</label>
+      <div class="opciones" role="group" aria-label="Tema">
+        {['Todo', ...temasRecurso].map((t, i) => <button type="button" class="chip" data-valor={i ? t : ''} aria-pressed={i === 0 ? 'true' : 'false'}>{t}</button>)}
+      </div>
+    </form>
+    <p class="suave" id="cuenta" aria-live="polite">{recursos.length} recursos</p>
+    <ul id="lista">
+      {recursos.map((r) => (
+        <li data-tema-r={r.tema} data-tipo={r.tipo} data-es={r.es ? '1' : ''} data-texto={normal(`${r.nombre} ${r.desc} ${r.tema} ${r.tipo}`)}>
+          <a href={r.url}><h2>{r.nombre}</h2><p>{r.desc}</p><span class="marcas"><span style={`background:var(--${color[r.tema]})`}>{r.tema}</span><span>{r.tipo}</span>{r.es && <span>En español</span>}</span></a>
+        </li>
+      ))}
+    </ul>
+    <p id="vacio" hidden>Ningún recurso coincide. Prueba con otra palabra o quita algún filtro.</p>
+  </div>
+</Base>
+<script>
+  const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
+  const q = $<HTMLInputElement>('#q'), tipo = $<HTMLSelectElement>('#tipo'), es = $<HTMLInputElement>('#es');
+  const chips = [...document.querySelectorAll<HTMLButtonElement>('.chip')];
+  const items = [...document.querySelectorAll<HTMLElement>('#lista li')];
+  let tema = '';
+  function filtrar() {
+    const palabras = q.value.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').split(/\s+/).filter(Boolean);
+    let n = 0;
+    for (const li of items) {
+      const d = li.dataset;
+      const ok = (!tema || d.temaR === tema) && (!tipo.value || d.tipo === tipo.value) && (!es.checked || !!d.es) && palabras.every((p) => d.texto!.includes(p));
+      li.hidden = !ok;
+      if (ok) n++;
+    }
+    $('#cuenta').textContent = n === 1 ? '1 recurso' : `${n} recursos`;
+    $('#vacio').hidden = n > 0;
+  }
+  chips.forEach((c) => c.addEventListener('click', () => { tema = c.dataset.valor!; chips.forEach((x) => x.setAttribute('aria-pressed', String(x === c))); filtrar(); }));
+  [q, tipo, es].forEach((el) => el.addEventListener('input', filtrar));
+  $('#filtros').addEventListener('submit', (e) => e.preventDefault());
+  filtrar();
+</script>
+<style>
+  form { display: flex; flex-wrap: wrap; gap: .9rem 1.2rem; align-items: center; margin-block: 2rem 1.2rem; }
+  .busca { flex: 1 1 18rem; }
+  input[type='search'], select { width: 100%; min-height: 3.2rem; padding: .4rem 1.1rem; border: 2px solid var(--linea); border-radius: 16px; background: var(--bg); }
+  .check { display: flex; gap: .5rem; align-items: center; }
+  .check input { width: 1.4rem; height: 1.4rem; accent-color: var(--acento); }
+  .opciones { flex-basis: 100%; }
+  #lista { list-style: none; padding: 0; margin-top: 1.2rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1rem; }
+  #lista a { display: flex; flex-direction: column; height: 100%; padding: 1.3rem 1.4rem; border-radius: 22px; background: var(--superficie); color: inherit; text-decoration: none; }
+  #lista a:hover { background: var(--lila-suave); }
+  #lista h2 { font-size: 1.35rem; }
+  #lista p { margin-block: .4rem 1.1rem; }
+  .marcas { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: auto; font-size: .95rem; }
+  .marcas span { padding: .1rem .7rem; border-radius: 99px; background: var(--bg); }
+  .marcas span:first-child { color: var(--noche); font-weight: 600; }
+</style>

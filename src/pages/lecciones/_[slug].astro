@@ -1,0 +1,65 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Arte from '../../components/Arte.astro';
+import { retosPorLeccion } from '../../retos';
+export async function getStaticPaths() {
+  const todas = (await getCollection('lecciones')).sort((a, b) => a.data.orden - b.data.orden);
+  return todas.map((leccion, i) => ({ params: { slug: leccion.id }, props: { leccion, siguiente: todas[i + 1] } }))
+    .filter(({ props }) => props.leccion.data.formato === 'pagina');
+}
+const { leccion, siguiente } = Astro.props;
+const { Content, headings } = await render(leccion);
+const d = leccion.data;
+const ids = retosPorLeccion[leccion.id];
+---
+<Base titulo={d.titulo} descripcion={d.resumen}>
+  <header class="apertura color" style={`--fondo:var(--${d.color})`}><div class="ancho">
+    <div><h1>{d.titulo}</h1><p>{d.resumen}</p></div>
+    <Arte leccion={leccion.id} />
+  </div></header>
+  <div class="ancho cuerpo">
+    <aside>
+      <div data-ids={ids.join(',')}>
+        <strong><span data-n>0</span> de {ids.length} retos</strong>
+        <span class="barra" aria-hidden="true"></span>
+      </div>
+      <nav aria-label="En esta lección">
+        <ul>{headings.filter((h) => h.depth === 2).map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}<li><a href="#ampliar">Para ampliar</a></li></ul>
+      </nav>
+    </aside>
+    <article class="prosa">
+      <Content />
+      <h2 id="ampliar">Para ampliar</h2>
+      <ul>{d.ampliar.map((a) => <li><a href={a.url}>{a.nombre}</a>. {a.desc}</li>)}</ul>
+      {siguiente && <p class="siguiente"><a class="boton" href={`/lecciones/${siguiente.id}`}>Siguiente: {siguiente.data.titulo}</a></p>}
+    </article>
+  </div>
+</Base>
+<style>
+  .cuerpo { display: grid; grid-template-columns: 15rem minmax(0, 48rem); gap: 2rem clamp(2rem, 6vw, 5rem); padding-top: 2.8rem; }
+  .apertura :global(svg) { max-width: 24rem; justify-self: end; }
+  aside { position: sticky; top: 6rem; align-self: start; display: grid; gap: 1.3rem; }
+  aside strong { font: 800 1.3rem var(--display); }
+  aside .barra { margin-top: .5rem; }
+  aside ul { list-style: none; padding: 0; }
+  aside a { display: block; padding: .4rem .8rem; margin-left: -.8rem; border-radius: 12px; color: inherit; text-decoration: none; line-height: 1.35; }
+  aside a:hover { background: var(--lila-suave); }
+  .prosa :global(> * + *) { margin-top: 1.2rem; }
+  .prosa :global(> h2) { margin-top: 4.2rem; }
+  .prosa :global(astro-island) { display: block; margin-block: 1.9rem; }
+  .prosa :global(> p), .prosa :global(> ul) { max-width: 65ch; }
+  .prosa :global(> ul) { padding-left: 1.2rem; }
+  .prosa :global(li + li) { margin-top: .35rem; }
+  .prosa :global(:not(pre) > code) { overflow-wrap: anywhere; }
+  .prosa :global(> p code), .prosa :global(> ul code), .prosa :global(.quiz code) { background: var(--lila-suave); padding: .1em .4em; border-radius: 7px; }
+  .prosa :global(> pre) { padding: 1.3rem; border-radius: var(--r); background: var(--codigo) !important; overflow-x: auto; font: .9rem/1.65 var(--mono); }
+  .prosa :global(> pre code) { font: inherit; }
+  .siguiente { padding-top: 1.5rem; }
+  @media (max-width: 900px) {
+    .cuerpo { grid-template-columns: minmax(0, 1fr); padding-top: 1.5rem; }
+    .apertura :global(svg) { justify-self: start; max-width: 15rem; }
+    aside { position: static; }
+    aside nav { display: none; }
+  }
+</style>

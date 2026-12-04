@@ -1,0 +1,10 @@
+---
+import { getEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import LeccionML from '../../components/LeccionML';
+const { data } = (await getEntry('lecciones', 'machine-learning'))!;
+---
+<Base titulo={data.titulo} descripcion={data.resumen} app>
+  <h1 class="oculto">{data.titulo}</h1>
+  <LeccionML ampliar={data.ampliar} client:load />
+</Base>

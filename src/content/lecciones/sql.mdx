@@ -1,0 +1,60 @@
+---
+titulo: "SQL: el caso de la tabla borrada"
+resumen: Alguien borró los pedidos un viernes a las 17:58. Averigua quién, consulta a consulta.
+tema: Datos
+orden: 2
+color: menta
+ampliar:
+  - { nombre: SQLBolt, url: "https://sqlbolt.com/", desc: "Más ejercicios cortos de SQL, en inglés." }
+  - { nombre: DB Fiddle, url: "https://www.db-fiddle.com/", desc: "Prueba tus consultas en PostgreSQL o MySQL." }
+  - { nombre: DataLemur, url: "https://datalemur.com", desc: "Preguntas de SQL de entrevistas, en inglés." }
+---
+import RetoSQL from '../../components/RetoSQL.tsx';
+import Quiz from '../../components/Quiz.tsx';
+import * as r from '../../retos/sql.ts';
+
+Es viernes por la tarde y la tabla `pedidos` de una tienda online ha desaparecido. Tienes tres tablas para investigar:
+
+- `empleados`: `id`, `nombre`, `equipo`, `ciudad`
+- `accesos`: `id`, `empleado_id`, `hora`, `sistema`
+- `comandos`: `id`, `acceso_id`, `hora`, `texto`
+
+SQL es el lenguaje para preguntar a una base de datos. `SELECT` indica qué columnas quieres (`*` son todas) y `FROM`, de qué tabla.
+
+<RetoSQL reto={r.explorar} client:visible />
+
+Puedes probar lo que quieras. La base de datos se restaura en cada consulta.
+
+## Filtra con WHERE
+
+`WHERE` deja solo las filas que cumplen una condición. Los textos van entre comillas simples.
+
+<RetoSQL reto={r.equipo} client:visible />
+
+Puedes exigir varias condiciones a la vez con `AND`, o que se cumpla alguna con `OR`.
+
+<RetoSQL reto={r.tarde} client:visible />
+
+<Quiz q={r.quizWhere} client:visible />
+
+## Ordena y limita
+
+`ORDER BY` ordena el resultado y `LIMIT` recorta el número de filas. Juntos responden a preguntas como «los más recientes» o «los más caros».
+
+<RetoSQL reto={r.ultimos} client:visible />
+
+## Agrupa y cuenta
+
+`GROUP BY` junta las filas que comparten un valor. Después puedes resumir cada grupo con `COUNT`, `SUM`, `AVG`, `MIN` o `MAX`.
+
+<RetoSQL reto={r.sistemas} client:visible />
+
+## Cruza tablas con JOIN
+
+`accesos` guarda el número de cada persona, pero su nombre está en `empleados`. `JOIN` une ambas tablas, y `ON` indica qué columnas deben coincidir.
+
+<RetoSQL reto={r.nombres} client:visible />
+
+Ya tienes todo lo necesario. El camino es `comandos`, luego `accesos` y por último `empleados`.
+
+<RetoSQL reto={r.culpable} client:visible />

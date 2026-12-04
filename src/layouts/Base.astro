@@ -1,0 +1,91 @@
+---
+import '@fontsource-variable/bricolage-grotesque/opsz.css';
+import '@fontsource-variable/figtree';
+import '@fontsource-variable/jetbrains-mono';
+import '../styles/global.css';
+import Cerebro from '../components/Cerebro.astro';
+interface Props { titulo?: string; descripcion: string; app?: boolean }
+const { titulo, descripcion, app = false } = Astro.props;
+const ruta = Astro.url.pathname;
+const nav = [['LLM', '/lecciones/llm'], ['RAG', '/lecciones/rag'], ['Machine learning', '/lecciones/machine-learning']];
+const completo = titulo ? `${titulo} · Cerebro y Código` : 'Cerebro y Código';
+---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{completo}</title>
+    <meta name="description" content={descripcion} />
+    <meta property="og:title" content={completo} />
+    <meta property="og:description" content={descripcion} />
+    <meta property="og:type" content="website" />
+    {Astro.site && <><meta property="og:url" content={new URL(Astro.url.pathname, Astro.site).href} /><meta property="og:image" content={new URL('/og.png', Astro.site).href} /><meta name="twitter:card" content="summary_large_image" /></>}
+    <meta name="theme-color" content="#5a36e0" />
+    <link rel="icon" href="/icono-cerebro.svg" type="image/svg+xml" />
+    <script is:inline>
+      try { const t = localStorage.getItem('cyc:tema'); if (t) document.documentElement.dataset.theme = t; } catch {}
+    </script>
+  </head>
+  <body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+    <header class:list={["cabecera", { app }]}>
+      <div class="ancho">
+        <a class="logo" href="/">
+          <Cerebro mini />
+          Cerebro y Código
+        </a>
+        <button class="hamburguesa" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menú"><i></i><i></i><i></i></button>
+        <nav id="menu" aria-label="Principal">
+          {nav.map(([n, h]) => <a href={h} aria-current={ruta.startsWith(h) ? 'page' : undefined}>{n}</a>)}
+        </nav>
+        <button class="tema" type="button" aria-label="Cambiar entre tema claro y oscuro">
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+        </button>
+      </div>
+    </header>
+    <main id="contenido"><slot /></main>
+    {!app && <footer class="pie">
+      <div class="ancho">
+        <p>Hecho por <a href="https://jotisdev.vercel.app">Juan Duran Bon</a></p>
+        <a class="red" href="https://github.com/Jotis86" aria-label="GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z" /></svg></a>
+        <a class="red" href="https://x.com/Jotinsky86" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" /></svg></a>
+      </div>
+    </footer>}
+    <script>
+      import { leer, marcar, alCambiar } from '../lib/progreso';
+
+      // Menú en móvil: se cierra al elegir, al tocar fuera o con Escape.
+      const boton = document.querySelector<HTMLButtonElement>('.hamburguesa')!, menu = document.querySelector('#menu')!;
+      const abrir = (si: boolean) => { boton.setAttribute('aria-expanded', String(si)); menu.classList.toggle('abierto', si); };
+      boton.addEventListener('click', () => abrir(boton.getAttribute('aria-expanded') !== 'true'));
+      document.addEventListener('click', (ev) => { if (!(ev.target as Element).closest('.hamburguesa')) abrir(false); });
+      document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape' && menu.classList.contains('abierto')) { abrir(false); boton.focus(); } });
+
+      document.querySelector('.tema')!.addEventListener('click', () => {
+        const raiz = document.documentElement;
+        const oscuro = raiz.dataset.theme ? raiz.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        raiz.dataset.theme = oscuro ? 'light' : 'dark';
+        try { localStorage.setItem('cyc:tema', raiz.dataset.theme); } catch {}
+      });
+
+      // [data-ids] muestra cuántos de esos elementos están completados.
+      const pintar = () => {
+        const hechos = leer();
+        document.querySelectorAll<HTMLElement>('[data-ids]').forEach((el) => {
+          const ids = el.dataset.ids!.split(',');
+          const n = ids.filter((i) => hechos.has(i)).length;
+          el.style.setProperty('--p', String(n / ids.length));
+          el.querySelectorAll('[data-n]').forEach((x) => { x.textContent = String(n); });
+        });
+        document.querySelectorAll<HTMLInputElement>('input[data-tema]').forEach((c) => { c.checked = hechos.has(c.dataset.tema!); });
+      };
+      document.addEventListener('change', (e) => {
+        const c = e.target as HTMLInputElement;
+        if (c.dataset?.tema) marcar(c.dataset.tema, c.checked);
+      });
+      alCambiar(pintar);
+      pintar();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+---
+// La marca: medio cerebro, medio código. `mini` es la versión para el logo.
+interface Props { mini?: boolean }
+const { mini = false } = Astro.props;
+const lobulos = [[120, 112, 68], [190, 82, 70], [268, 98, 68], [322, 152, 58], [306, 214, 44], [78, 172, 54], [128, 212, 52], [210, 170, 92], [248, 236, 36]];
+const lineas: [number, number, string][] = [[0, 80, 'amarillo'], [0, 60, 'menta'], [18, 84, 'lila'], [18, 70, 'coral'], [36, 90, 'menta'], [18, 60, 'amarillo'], [0, 110, 'lila'], [18, 70, 'coral'], [0, 40, 'menta']];
+const id = mini ? 'cerebro-mini' : 'cerebro';
+---
+<svg class:list={{ mini }} viewBox="22 10 360 264" role={mini ? undefined : 'img'} aria-hidden={mini ? 'true' : undefined} aria-label={mini ? undefined : 'Un cerebro: una mitad son pliegues y la otra, líneas de código'}>
+  <clipPath id={id}>{lobulos.map(([x, y, r]) => <circle cx={x} cy={y} r={r} />)}</clipPath>
+  <g clip-path={`url(#${id})`}>
+    <rect width="203" height="300" fill="var(--coral)" /><rect x="203" width="200" height="300" fill="var(--mitad)" />
+    {mini ? <>
+      <path d="M72 150c40-30 70 6 46 34s16 50 46 26" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" />
+      {[['amarillo', 84, 80], ['menta', 136, 110], ['lila', 188, 70]].map(([c, y, w]) => <rect x="232" y={y} width={w} height="24" rx="12" fill={`var(--${c})`} />)}
+    </> : <>
+      <g fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"><path d="M62 130c30-22 52 4 34 26s12 44 40 24" /><path d="M110 70c8 34 46 24 52 0M150 108c-16 26 10 42 34 26M176 60c-8 18 4 30 14 28M60 196c22-4 34 10 30 26M124 232c4-26 34-34 54-16M170 176c8 10 14 10 20 5" /></g>
+      {lineas.map(([i, w, c], k) => <rect class="linea" style={`--k:${k}`} x={222 + i} y={36 + k * 25} width={w} height="12" rx="6" fill={`var(--${c})`} />)}
+    </>}
+  </g>
+</svg>
+<style>
+  svg { --mitad: var(--noche); width: 100%; }
+  svg.mini { width: 2.7rem; }
+  :global(:root[data-theme='dark']) svg { --mitad: #6a48ea; }
+  @media (prefers-color-scheme: dark) { :global(:root:not([data-theme='light'])) svg { --mitad: #6a48ea; } }
+  @media (prefers-reduced-motion: no-preference) {
+    .linea { transform-box: fill-box; transform-origin: left; animation: escribir .5s calc(var(--k) * 90ms) cubic-bezier(.2, .8, .2, 1) backwards; }
+    @keyframes escribir { from { transform: scaleX(.15); } }
+  }
+</style>

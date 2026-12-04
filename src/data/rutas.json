@@ -1,0 +1,1470 @@
+[
+ {
+  "slug": "analista-datos",
+  "titulo": "Analista de Datos",
+  "duracion": "8-12 semanas",
+  "nivel": "Principiante a Intermedio",
+  "dedicacion": "10-15h/semana",
+  "objetivo": "Convertirte en un analista de datos capaz de extraer insights valiosos de conjuntos de datos complejos, crear visualizaciones impactantes y presentar hallazgos de manera clara y accionable para la toma de decisiones empresariales.",
+  "logros": [
+   "Dominar Python para análisis de datos",
+   "Gestionar y limpiar datasets reales",
+   "Crear visualizaciones profesionales",
+   "Trabajar con bases de datos SQL",
+   "Usar Power BI para dashboards ejecutivos",
+   "Entender metodologías ágiles de trabajo",
+   "Construir un portafolio de proyectos"
+  ],
+  "fases": [
+   {
+    "titulo": "Fundamentos de Python",
+    "ini": 1,
+    "fin": 2,
+    "objetivo": "Establecer una base sólida en programación con Python.",
+    "temas": [
+     "Python",
+     "Buenas_practicas_Python",
+     "IDEs"
+    ],
+    "recursos": [
+     {
+      "nombre": "Real Python",
+      "url": "https://realpython.com",
+      "desc": "Tutoriales estructurados"
+     },
+     {
+      "nombre": "Exercism",
+      "url": "https://exercism.org/",
+      "desc": "Ejercicios prácticos"
+     }
+    ],
+    "proyecto": [
+     "Crear un script que analice archivos CSV básicos y genere estadísticas descriptivas."
+    ]
+   },
+   {
+    "titulo": "Gestión de Datos",
+    "ini": 3,
+    "fin": 4,
+    "objetivo": "Aprender a obtener, limpiar y preparar datos para análisis.",
+    "temas": [
+     "Bases_de_datos",
+     "Obtencion_datos",
+     "Limpieza_datos_Python"
+    ],
+    "recursos": [
+     {
+      "nombre": "SQLBolt",
+      "url": "https://sqlbolt.com/",
+      "desc": "Práctica SQL interactiva"
+     },
+     {
+      "nombre": "Kaggle Datasets",
+      "url": "https://www.kaggle.com/datasets",
+      "desc": "Datos reales"
+     },
+     {
+      "nombre": "DB-Fiddle",
+      "url": "https://www.db-fiddle.com/",
+      "desc": "Pruebas SQL online"
+     }
+    ],
+    "proyecto": [
+     "Crear un pipeline de limpieza de datos que tome un dataset sucio y lo prepare para análisis."
+    ]
+   },
+   {
+    "titulo": "Análisis Exploratorio",
+    "ini": 5,
+    "fin": 6,
+    "objetivo": "Descubrir patrones y generar insights preliminares.",
+    "temas": [
+     "Python_Analisis_Datos",
+     "Tipos_graficos"
+    ],
+    "recursos": [
+     {
+      "nombre": "Data Viz Project",
+      "url": "https://datavizproject.com/",
+      "desc": "Inspiración visual"
+     },
+     {
+      "nombre": "Google Colab",
+      "url": "https://colab.research.google.com/",
+      "desc": "Entorno de análisis"
+     }
+    ],
+    "proyecto": [
+     "Realizar un análisis exploratorio completo de un dataset de e-commerce con pandas y numpy."
+    ]
+   },
+   {
+    "titulo": "Visualización Avanzada",
+    "ini": 7,
+    "fin": 8,
+    "objetivo": "Comunicar hallazgos a través de visualizaciones efectivas.",
+    "temas": [
+     "Visualizacion_Python",
+     "PowerBI",
+     "DAX_en_PowerBI"
+    ],
+    "recursos": [
+     {
+      "nombre": "ColorBrewer",
+      "url": "https://colorbrewer2.org/",
+      "desc": "Paletas profesionales"
+     },
+     {
+      "nombre": "From Data to Viz",
+      "url": "https://www.data-to-viz.com",
+      "desc": "Guía de visualizaciones"
+     }
+    ],
+    "proyecto": [
+     "Crear un dashboard interactivo en Power BI con KPIs empresariales."
+    ]
+   },
+   {
+    "titulo": "Contexto Profesional",
+    "ini": 9,
+    "fin": 10,
+    "objetivo": "Entender el ecosistema laboral y metodologías de trabajo.",
+    "temas": [
+     "Roles_en_Datos",
+     "Metodologia_Agil"
+    ],
+    "recursos": [
+     {
+      "nombre": "DataLemur",
+      "url": "https://datalemur.com",
+      "desc": "Práctica para entrevistas"
+     },
+     {
+      "nombre": "Levels.fyi",
+      "url": "https://www.levels.fyi/",
+      "desc": "Benchmarks salariales"
+     }
+    ],
+    "proyecto": [
+     "Simular un sprint ágil analizando métricas de producto para un stakeholder ficticio."
+    ]
+   },
+   {
+    "titulo": "Proyecto Final y Portafolio",
+    "ini": 11,
+    "fin": 12,
+    "objetivo": "Consolidar conocimientos en un proyecto integral.",
+    "temas": [
+     "Streamlit"
+    ],
+    "recursos": [
+     {
+      "nombre": "Streamlit Gallery",
+      "url": "https://streamlit.io/gallery",
+      "desc": "Inspiración"
+     },
+     {
+      "nombre": "GitHub",
+      "url": "https://github.com",
+      "desc": "Versionado del proyecto"
+     }
+    ],
+    "proyecto": [
+     "Crear una aplicación web con Streamlit que permita explorar un dataset interactivamente, con al menos 3 tipos de análisis diferentes."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "cientifico-datos",
+  "titulo": "Científico de Datos",
+  "duracion": "12-16 semanas",
+  "nivel": "Intermedio a Avanzado",
+  "dedicacion": "15-20h/semana",
+  "objetivo": "Desarrollar modelos predictivos y soluciones avanzadas de machine learning para resolver problemas complejos de negocio, desde la experimentación hasta la puesta en producción de algoritmos inteligentes.",
+  "logros": [
+   "Dominar algoritmos de Machine Learning y Deep Learning",
+   "Implementar pipelines completos de ML",
+   "Desplegar modelos en producción",
+   "Trabajar con APIs y web scraping avanzado",
+   "Crear soluciones end-to-end con datos reales",
+   "Construir un portafolio profesional de ML",
+   "Entender MLOps y ciclo de vida de modelos"
+  ],
+  "fases": [
+   {
+    "titulo": "Base Sólida de Analista",
+    "ini": 1,
+    "fin": 4,
+    "objetivo": "Consolidar fundamentos de análisis de datos (versión condensada de la ruta de Analista).",
+    "temas": [
+     "Python",
+     "Python_Analisis_Datos",
+     "Bases_de_datos",
+     "Limpieza_datos_Python",
+     "Visualizacion_Python"
+    ],
+    "recursos": [
+     {
+      "nombre": "Google Colab",
+      "url": "https://colab.research.google.com/",
+      "desc": "Entorno con GPUs gratuitas"
+     },
+     {
+      "nombre": "Kaggle Learn",
+      "url": "https://www.kaggle.com/learn",
+      "desc": "Cursos intro rápidos"
+     }
+    ],
+    "proyecto": [
+     "Análisis exploratorio completo de un dataset complejo con más de 100k registros, incluyendo feature engineering básico."
+    ]
+   },
+   {
+    "titulo": "Machine Learning Foundations",
+    "ini": 5,
+    "fin": 8,
+    "objetivo": "Dominar algoritmos de ML supervisado y no supervisado.",
+    "temas": [
+     "Machine_Learning",
+     "Proyectos_ML",
+     "Herramientas_IA_1",
+     "Herramientas_IA_2"
+    ],
+    "recursos": [
+     {
+      "nombre": "Kaggle Competitions",
+      "url": "https://www.kaggle.com/competitions",
+      "desc": "Competencias reales"
+     },
+     {
+      "nombre": "ML Playground",
+      "url": "https://ml-playground.com/",
+      "desc": "Visualización de algoritmos"
+     },
+     {
+      "nombre": "Repositorio de 6 Proyectos de ML",
+      "url": "https://github.com/Jotis86/Machine-Learning",
+      "desc": "Proyectos completos educativos: clasificación, regresión, clustering, series temporales y NLP"
+     }
+    ],
+    "proyecto": [
+     "1. Semana 5-6: Modelo de clasificación para detección de fraude (Ver ejemplos en repositorio de proyectos ML)",
+     "2. Semana 7-8: Sistema de recomendación con técnicas de clustering"
+    ]
+   },
+   {
+    "titulo": "Deep Learning y Técnicas Avanzadas",
+    "ini": 9,
+    "fin": 12,
+    "objetivo": "Implementar redes neuronales y técnicas de DL para problemas complejos.",
+    "temas": [
+     "Deep_Learning",
+     "APIs",
+     "Web_Scraping"
+    ],
+    "recursos": [
+     {
+      "nombre": "TensorFlow Playground",
+      "url": "https://playground.tensorflow.org/",
+      "desc": "Experimentación visual"
+     },
+     {
+      "nombre": "Fast.ai",
+      "url": "https://course.fast.ai",
+      "desc": "Curso práctico de DL"
+     },
+     {
+      "nombre": "Hugging Face",
+      "url": "https://huggingface.co/spaces",
+      "desc": "Modelos pre-entrenados"
+     }
+    ],
+    "proyecto": [
+     "1. Semana 9-10: Red neuronal para clasificación de imágenes",
+     "2. Semana 11-12: Modelo de NLP para análisis de sentimientos de tweets"
+    ]
+   },
+   {
+    "titulo": "Despliegue y MLOps",
+    "ini": 13,
+    "fin": 16,
+    "objetivo": "Llevar modelos a producción y entender el ciclo completo de ML.",
+    "temas": [
+     "Streamlit",
+     "Docker",
+     "DevOps",
+     "Bash"
+    ],
+    "recursos": [
+     {
+      "nombre": "MLflow",
+      "url": "https://mlflow.org/",
+      "desc": "Gestión del ciclo de vida ML"
+     },
+     {
+      "nombre": "Render",
+      "url": "https://render.com/",
+      "desc": "Despliegue sencillo"
+     },
+     {
+      "nombre": "GitHub Actions",
+      "url": "https://github.com/features/actions",
+      "desc": "CI/CD para ML"
+     }
+    ],
+    "proyecto": [
+     "API REST que sirva un modelo de ML dockerizada, con frontend en Streamlit y pipeline automatizado de reentrenamiento."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "desarrollador-python",
+  "titulo": "Desarrollador Python Full-Stack",
+  "duracion": "10-14 semanas",
+  "nivel": "Principiante a Avanzado",
+  "dedicacion": "12-18h/semana",
+  "objetivo": "Convertirte en un desarrollador Python Full-Stack capaz de crear aplicaciones web completas desde el backend hasta el frontend, con APIs robustas, bases de datos optimizadas y despliegue en producción usando las mejores prácticas de la industria.",
+  "logros": [
+   "Dominar Python para desarrollo web",
+   "Crear APIs REST profesionales",
+   "Gestionar bases de datos relacionales y NoSQL",
+   "Implementar testing automatizado",
+   "Desplegar aplicaciones con Docker",
+   "Aplicar metodologías ágiles",
+   "Construir un portafolio de aplicaciones web"
+  ],
+  "fases": [
+   {
+    "titulo": "Fundamentos Sólidos de Python",
+    "ini": 1,
+    "fin": 3,
+    "objetivo": "Dominar Python y establecer bases sólidas de programación.",
+    "temas": [
+     "Python",
+     "Buenas_practicas_Python",
+     "Testing_en_Python",
+     "Pytest"
+    ],
+    "recursos": [
+     {
+      "nombre": "Real Python",
+      "url": "https://realpython.com",
+      "desc": "Tutoriales avanzados"
+     },
+     {
+      "nombre": "Python Tutor",
+      "url": "https://pythontutor.com/",
+      "desc": "Visualización de código"
+     },
+     {
+      "nombre": "Exercism",
+      "url": "https://exercism.org/",
+      "desc": "Ejercicios con mentoring"
+     }
+    ],
+    "proyecto": [
+     "Semana 1: Calculadora avanzada con manejo de errores",
+     "Semana 2: Sistema de gestión de biblioteca (CLI)",
+     "Semana 3: API básica con Flask + tests unitarios"
+    ]
+   },
+   {
+    "titulo": "Control de Versiones Avanzado",
+    "ini": 4,
+    "fin": 5,
+    "objetivo": "Dominar Git y GitHub para colaboración profesional.",
+    "temas": [
+     "Git_y_GitHub"
+    ],
+    "recursos": [
+     {
+      "nombre": "GitHub Skills",
+      "url": "https://skills.github.com/",
+      "desc": "Ejercicios interactivos"
+     },
+     {
+      "nombre": "Git Diagram",
+      "url": "https://gitdiagram.com",
+      "desc": "Visualización de flujos"
+     },
+     {
+      "nombre": "Oh My Git!",
+      "url": "https://ohmygit.org/",
+      "desc": "Juego para aprender Git"
+     }
+    ],
+    "proyecto": [
+     "Configurar flujo de trabajo con Git Flow",
+     "Colaborar en proyecto open source (issues + PRs)",
+     "Automatizar hooks de pre-commit y CI básico"
+    ]
+   },
+   {
+    "titulo": "Datos y APIs",
+    "ini": 6,
+    "fin": 8,
+    "objetivo": "Integrar aplicaciones con bases de datos y servicios externos.",
+    "temas": [
+     "Bases_de_datos",
+     "APIs",
+     "Limpieza_datos_Python"
+    ],
+    "recursos": [
+     {
+      "nombre": "SQLBolt",
+      "url": "https://sqlbolt.com/",
+      "desc": "SQL interactivo"
+     },
+     {
+      "nombre": "DB-Fiddle",
+      "url": "https://www.db-fiddle.com/",
+      "desc": "Playground SQL"
+     },
+     {
+      "nombre": "Public APIs",
+      "url": "https://github.com/public-apis/public-apis",
+      "desc": "APIs gratuitas"
+     }
+    ],
+    "proyecto": [
+     "Semana 6: CRUD completo con SQLAlchemy",
+     "Semana 7: API REST que consume servicios externos",
+     "Semana 8: ETL pipeline para procesar datos masivos"
+    ]
+   },
+   {
+    "titulo": "Desarrollo Web y Frontend",
+    "ini": 9,
+    "fin": 11,
+    "objetivo": "Crear aplicaciones web completas con interfaces de usuario.",
+    "temas": [
+     "Desarrollo_Web",
+     "Streamlit"
+    ],
+    "recursos": [
+     {
+      "nombre": "Streamlit Gallery",
+      "url": "https://streamlit.io/gallery",
+      "desc": "Inspiración"
+     },
+     {
+      "nombre": "FastAPI Docs",
+      "url": "https://fastapi.tiangolo.com/",
+      "desc": "Framework moderno"
+     },
+     {
+      "nombre": "Bootstrap",
+      "url": "https://getbootstrap.com/",
+      "desc": "CSS framework"
+     }
+    ],
+    "proyecto": [
+     "Semana 9: Blog personal con Django",
+     "Semana 10: Dashboard interactivo con Streamlit",
+     "Semana 11: SPA (Single Page App) con FastAPI + React"
+    ]
+   },
+   {
+    "titulo": "DevOps y Despliegue",
+    "ini": 12,
+    "fin": 14,
+    "objetivo": "Llevar aplicaciones a producción con herramientas profesionales.",
+    "temas": [
+     "Docker",
+     "DevOps",
+     "Bash",
+     "CICD",
+     "Metodologia_Agil"
+    ],
+    "recursos": [
+     {
+      "nombre": "Play with Docker",
+      "url": "https://labs.play-with-docker.com/",
+      "desc": "Práctica online"
+     },
+     {
+      "nombre": "Railway",
+      "url": "https://railway.com",
+      "desc": "Despliegue sencillo"
+     },
+     {
+      "nombre": "GitHub Actions",
+      "url": "https://github.com/features/actions",
+      "desc": "CI/CD gratuito"
+     }
+    ],
+    "proyecto": [
+     "Aplicación web full-stack dockerizada con CI/CD, incluyendo frontend, backend, base de datos y monitoreo."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ingeniero-devops",
+  "titulo": "Ingeniero DevOps",
+  "duracion": "12-16 semanas",
+  "nivel": "Intermedio a Avanzado",
+  "dedicacion": "15-20h/semana",
+  "objetivo": "Convertirte en un Ingeniero DevOps capaz de automatizar despliegues, gestionar infraestructura como código, orquestar sistemas distribuidos y crear pipelines CI/CD robustos que aceleren el desarrollo y mejoren la confiabilidad de las aplicaciones.",
+  "logros": [
+   "Dominar contenerización con Docker y Kubernetes",
+   "Implementar infraestructura como código (IaC)",
+   "Crear pipelines CI/CD automatizados",
+   "Gestionar monitoreo y observabilidad",
+   "Automatizar procesos con Python",
+   "Aplicar principios de seguridad (DevSecOps)",
+   "Construir sistemas altamente disponibles"
+  ],
+  "fases": [
+   {
+    "titulo": "Fundamentos y Automatización",
+    "ini": 1,
+    "fin": 3,
+    "objetivo": "Establecer bases sólidas en Python y automatización de tareas.",
+    "temas": [
+     "Python",
+     "Automatizacion_Python",
+     "Git_y_GitHub"
+    ],
+    "recursos": [
+     {
+      "nombre": "GitHub Skills",
+      "url": "https://skills.github.com/",
+      "desc": "Git workflows avanzados"
+     },
+     {
+      "nombre": "Python Tutor",
+      "url": "https://pythontutor.com/",
+      "desc": "Debugging scripts"
+     },
+     {
+      "nombre": "Regex101",
+      "url": "https://regex101.com/",
+      "desc": "Automatización de texto"
+     }
+    ],
+    "proyecto": [
+     "Semana 1: Scripts de automatización para backup de sistemas",
+     "Semana 2: Bot para gestión automática de repositorios Git",
+     "Semana 3: Sistema de monitoreo básico con alertas"
+    ]
+   },
+   {
+    "titulo": "Contenerización y Orquestación",
+    "ini": 4,
+    "fin": 7,
+    "objetivo": "Dominar Docker y Kubernetes para despliegue de aplicaciones.",
+    "temas": [
+     "Docker",
+     "Kubernetes"
+    ],
+    "recursos": [
+     {
+      "nombre": "Play with Docker",
+      "url": "https://labs.play-with-docker.com/",
+      "desc": "Laboratorio online"
+     },
+     {
+      "nombre": "Docker Hub",
+      "url": "https://hub.docker.com/",
+      "desc": "Registry de imágenes"
+     }
+    ],
+    "proyecto": [
+     "Semana 4: Dockerizar aplicación multi-tier (frontend, backend, DB)",
+     "Semana 5: Crear imágenes optimizadas y multi-stage builds",
+     "Semana 6: Desplegar aplicación en cluster Kubernetes",
+     "Semana 7: Implementar service mesh con Istio"
+    ]
+   },
+   {
+    "titulo": "Infraestructura como Código",
+    "ini": 8,
+    "fin": 11,
+    "objetivo": "Automatizar la gestión de infraestructura cloud.",
+    "temas": [
+     "Bash",
+     "Terraform",
+     "CICD",
+     "GitHub_Actions",
+     "Jenkins_2"
+    ],
+    "recursos": [
+     {
+      "nombre": "Terraform Registry",
+      "url": "https://registry.terraform.io/",
+      "desc": "Módulos reutilizables"
+     },
+     {
+      "nombre": "AWS Free Tier",
+      "url": "https://aws.amazon.com/free/",
+      "desc": "Práctica en cloud"
+     },
+     {
+      "nombre": "Ansible Galaxy",
+      "url": "https://galaxy.ansible.com/",
+      "desc": "Playbooks de automatización"
+     }
+    ],
+    "proyecto": [
+     "Semana 8: Infraestructura AWS con Terraform (VPC, EC2, RDS)",
+     "Semana 9: Pipeline CI/CD con Jenkins y GitHub Actions",
+     "Semana 10: Configuración automática con Ansible",
+     "Semana 11: Disaster recovery y backup automatizado"
+    ]
+   },
+   {
+    "titulo": "Cultura DevOps y Testing",
+    "ini": 12,
+    "fin": 14,
+    "objetivo": "Implementar cultura DevOps y prácticas de testing.",
+    "temas": [
+     "DevOps",
+     "Testing_en_Python",
+     "Metodologia_Agil"
+    ],
+    "recursos": [
+     {
+      "nombre": "DORA Metrics",
+      "url": "https://www.devops-research.com/research.html",
+      "desc": "Métricas DevOps"
+     },
+     {
+      "nombre": "Chaos Engineering",
+      "url": "https://principlesofchaos.org/",
+      "desc": "Testing de resilencia"
+     },
+     {
+      "nombre": "SRE Book",
+      "url": "https://sre.google/books/",
+      "desc": "Site Reliability Engineering"
+     }
+    ],
+    "proyecto": [
+     "Semana 12: Implementar testing automatizado en pipeline",
+     "Semana 13: Chaos engineering y pruebas de resilencia",
+     "Semana 14: Métricas DORA y mejora continua"
+    ]
+   },
+   {
+    "titulo": "Proyecto Final Integrador",
+    "ini": 15,
+    "fin": 16,
+    "objetivo": "Consolidar todos los conocimientos en un proyecto enterprise.",
+    "temas": [],
+    "recursos": [],
+    "proyecto": [
+     "Plataforma completa de e-commerce con infraestructura completamente automatizada, incluyendo múltiples ambientes, monitoreo, seguridad y auto-scaling."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ingeniero-datos",
+  "titulo": "Ingeniero de Datos",
+  "duracion": "20-24 semanas",
+  "nivel": "Intermedio a Avanzado",
+  "dedicacion": "20-25h/semana",
+  "objetivo": "Convertirte en un Ingeniero de Datos capaz de diseñar, construir y mantener arquitecturas de datos escalables, crear pipelines robustos de ETL/ELT, gestionar data lakes y warehouses, y garantizar la calidad y disponibilidad de datos para equipos de análisis y ciencia de datos.",
+  "logros": [
+   "Diseñar arquitecturas de datos escalables",
+   "Construir pipelines ETL/ELT robustos",
+   "Gestionar data lakes y data warehouses",
+   "Implementar streaming de datos en tiempo real",
+   "Orquestar workflows complejos de datos",
+   "Garantizar calidad y governance de datos",
+   "Trabajar con tecnologías Big Data",
+   "Aplicar principios de DataOps"
+  ],
+  "fases": [
+   {
+    "titulo": "Fundamentos y Python Avanzado",
+    "ini": 1,
+    "fin": 4,
+    "objetivo": "Establecer bases sólidas en programación y automatización para ingeniería de datos.",
+    "temas": [
+     "Python",
+     "Buenas_practicas_Python",
+     "Automatizacion_Python",
+     "Testing_en_Python"
+    ],
+    "recursos": [
+     {
+      "nombre": "Real Python",
+      "url": "https://realpython.com",
+      "desc": "Python para ingeniería de datos"
+     },
+     {
+      "nombre": "Python Tutor",
+      "url": "https://pythontutor.com/",
+      "desc": "Debugging avanzado"
+     },
+     {
+      "nombre": "Exercism",
+      "url": "https://exercism.org/",
+      "desc": "Algoritmos y estructuras de datos"
+     }
+    ],
+    "proyecto": [
+     "Semana 1: Framework de logging y monitoring para scripts",
+     "Semana 2: Sistema de configuración dinámico con variables de entorno",
+     "Semana 3: CLI avanzado para administración de datos"
+    ]
+   },
+   {
+    "titulo": "Gestión Avanzada de Datos",
+    "ini": 5,
+    "fin": 10,
+    "objetivo": "Dominar técnicas de extracción, transformación y carga de datos.",
+    "temas": [
+     "Bases_de_datos",
+     "Obtencion_datos",
+     "Limpieza_datos_Python",
+     "Web_Scraping",
+     "APIs",
+     "Airflow",
+     "Kafka",
+     "Spark"
+    ],
+    "recursos": [
+     {
+      "nombre": "dbt",
+      "url": "https://www.getdbt.com/",
+      "desc": "Transformaciones modernas de datos"
+     },
+     {
+      "nombre": "SQLBolt",
+      "url": "https://sqlbolt.com/",
+      "desc": "SQL avanzado"
+     },
+     {
+      "nombre": "Awesome Public Datasets",
+      "url": "https://github.com/awesomedata/awesome-public-datasets",
+      "desc": "Fuentes de datos"
+     },
+     {
+      "nombre": "Public APIs",
+      "url": "https://github.com/public-apis/public-apis",
+      "desc": "APIs para integración"
+     }
+    ],
+    "proyecto": [
+     "Semana 4: Pipeline ETL con múltiples fuentes de datos",
+     "Semana 5: Data warehouse dimensional con dbt",
+     "Semana 6: Sistema de web scraping distribuido",
+     "Semana 7: API gateway para unificación de datos"
+    ]
+   },
+   {
+    "titulo": "Big Data y Procesamiento Distribuido",
+    "ini": 11,
+    "fin": 15,
+    "objetivo": "Trabajar con volúmenes masivos de datos usando tecnologías distribuidas.",
+    "temas": [
+     "Python_Analisis_Datos",
+     "Bash",
+     "Docker",
+     "Kubernetes"
+    ],
+    "recursos": [
+     {
+      "nombre": "Apache Spark",
+      "url": "https://spark.apache.org/",
+      "desc": "Procesamiento distribuido"
+     },
+     {
+      "nombre": "Apache Kafka",
+      "url": "https://kafka.apache.org/",
+      "desc": "Streaming de datos"
+     },
+     {
+      "nombre": "Apache Airflow",
+      "url": "https://airflow.apache.org/",
+      "desc": "Orquestación de workflows"
+     },
+     {
+      "nombre": "Hadoop Ecosystem",
+      "url": "https://hadoop.apache.org/",
+      "desc": "Big Data tools"
+     }
+    ],
+    "proyecto": [
+     "Semana 8: Cluster Spark para procesamiento batch",
+     "Semana 9: Pipeline streaming con Kafka y Spark Streaming",
+     "Semana 10: Data lake con formato Delta/Iceberg",
+     "Semana 11: Orquestación compleja con Airflow"
+    ]
+   },
+   {
+    "titulo": "Cloud y DataOps",
+    "ini": 15,
+    "fin": 20,
+    "objetivo": "Implementar soluciones de datos en la nube con prácticas DevOps.",
+    "temas": [
+     "CICD",
+     "Terraform",
+     "DevOps",
+     "Metodologia_Agil"
+    ],
+    "recursos": [
+     {
+      "nombre": "AWS Data Services",
+      "url": "https://aws.amazon.com/big-data/",
+      "desc": "S3, Redshift, EMR"
+     },
+     {
+      "nombre": "Google Cloud Data",
+      "url": "https://cloud.google.com/products/data-analytics",
+      "desc": "BigQuery, Dataflow"
+     },
+     {
+      "nombre": "Azure Data Platform",
+      "url": "https://azure.microsoft.com/en-us/products/category/analytics",
+      "desc": "Synapse, Data Factory"
+     },
+     {
+      "nombre": "Terraform Registry",
+      "url": "https://registry.terraform.io/",
+      "desc": "Módulos de datos"
+     }
+    ],
+    "proyecto": [
+     "Semana 12: Data platform en AWS con Terraform",
+     "Semana 13: CI/CD para pipelines de datos",
+     "Semana 14: Monitoring y alertas para data quality",
+     "Semana 15: Multi-cloud data replication strategy"
+    ]
+   },
+   {
+    "titulo": "Proyecto Final Enterprise",
+    "ini": 20,
+    "fin": 24,
+    "objetivo": "Crear una plataforma completa de datos para una empresa ficticia.",
+    "temas": [
+     "Roles_en_Datos"
+    ],
+    "recursos": [],
+    "proyecto": [
+     "Plataforma completa de datos para e-commerce que incluye: ingesta en tiempo real, data lake, data warehouse, ML feature store, APIs de datos y dashboards ejecutivos."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ml-engineer",
+  "titulo": "Ingeniero de Machine Learning",
+  "duracion": "20-24 semanas",
+  "nivel": "Intermedio a Avanzado",
+  "dedicacion": "20-22h/semana",
+  "objetivo": "Convertirte en un Ingeniero de Machine Learning capaz de llevar modelos desde la experimentación hasta producción a escala, implementando pipelines MLOps robustos, optimizando el rendimiento de modelos, y asegurando la fiabilidad y mantenibilidad de sistemas de ML en entornos empresariales.",
+  "logros": [
+   "Desarrollar y optimizar modelos de ML end-to-end",
+   "Implementar pipelines MLOps completos",
+   "Desplegar modelos escalables en producción",
+   "Crear sistemas de monitoring y observabilidad",
+   "Automatizar reentrenamiento y versionado de modelos",
+   "Optimizar modelos para rendimiento y eficiencia",
+   "Aplicar CI/CD en proyectos de ML",
+   "Gestionar feature stores y data pipelines",
+   "Feature engineering avanzado",
+   "Model selection y evaluation",
+   "Hyperparameter tuning",
+   "Model compression y optimization",
+   "Distributed training",
+   "Online learning",
+   "Model explainability",
+   "CI/CD para ML",
+   "Container orchestration",
+   "Infrastructure as Code",
+   "Monitoring y logging",
+   "Version control (code, data, models)",
+   "API design",
+   "Performance optimization",
+   "Comunicación técnica",
+   "Trabajo en equipo ágil",
+   "Documentación efectiva",
+   "Code review",
+   "Problem solving"
+  ],
+  "fases": [
+   {
+    "titulo": "Fundamentos de ML y Python Avanzado",
+    "ini": 1,
+    "fin": 4,
+    "objetivo": "Establecer bases sólidas en ML y mejores prácticas de programación.",
+    "temas": [
+     "Python",
+     "Buenas_practicas_Python",
+     "Testing_en_Python",
+     "Pytest",
+     "Machine_Learning",
+     "Proyectos_ML"
+    ],
+    "recursos": [
+     {
+      "nombre": "Repositorio de 6 Proyectos de ML",
+      "url": "https://github.com/Jotis86/Machine-Learning",
+      "desc": "Proyectos completos educativos"
+     },
+     {
+      "nombre": "Scikit-learn Course",
+      "url": "https://inria.github.io/scikit-learn-mooc/",
+      "desc": "ML fundamentos"
+     },
+     {
+      "nombre": "Google Colab",
+      "url": "https://colab.research.google.com/",
+      "desc": "Experimentación con GPU"
+     },
+     {
+      "nombre": "Made With ML",
+      "url": "https://madewithml.com/",
+      "desc": "MLOps y producción"
+     }
+    ],
+    "proyecto": [
+     "Semana 1-2: Pipeline ML completo con tests unitarios y validación",
+     "Semana 3-4: Sistema de feature engineering modular y reutilizable"
+    ]
+   },
+   {
+    "titulo": "Desarrollo y Optimización de Modelos",
+    "ini": 5,
+    "fin": 8,
+    "objetivo": "Dominar técnicas de optimización y evaluación avanzada de modelos.",
+    "temas": [
+     "Deep_Learning",
+     "Herramientas_IA_1",
+     "Herramientas_IA_2",
+     "Python_Analisis_Datos",
+     "Visualizacion_Python"
+    ],
+    "recursos": [
+     {
+      "nombre": "Optuna",
+      "url": "https://optuna.org/",
+      "desc": "Hyperparameter optimization"
+     },
+     {
+      "nombre": "SHAP",
+      "url": "https://shap.readthedocs.io/",
+      "desc": "Model interpretability"
+     },
+     {
+      "nombre": "Evidently AI",
+      "url": "https://www.evidentlyai.com/",
+      "desc": "ML monitoring"
+     },
+     {
+      "nombre": "Kaggle Competitions",
+      "url": "https://www.kaggle.com/competitions",
+      "desc": "Práctica competitiva"
+     }
+    ],
+    "proyecto": [
+     "Semana 5-6: Sistema de AutoML con optimización de hiperparámetros",
+     "Semana 7-8: Framework de evaluación de modelos con métricas personalizadas"
+    ]
+   },
+   {
+    "titulo": "MLOps y Despliegue",
+    "ini": 9,
+    "fin": 12,
+    "objetivo": "Implementar infraestructura MLOps y llevar modelos a producción.",
+    "temas": [
+     "Docker",
+     "Kubernetes",
+     "CICD",
+     "GitHub_Actions",
+     "DevOps",
+     "Bash",
+     "APIs"
+    ],
+    "recursos": [
+     {
+      "nombre": "MLflow",
+      "url": "https://mlflow.org/",
+      "desc": "ML lifecycle management"
+     },
+     {
+      "nombre": "Kubeflow",
+      "url": "https://www.kubeflow.org/",
+      "desc": "ML workflows en Kubernetes"
+     },
+     {
+      "nombre": "DVC",
+      "url": "https://dvc.org/",
+      "desc": "Data version control"
+     },
+     {
+      "nombre": "Great Expectations",
+      "url": "https://greatexpectations.io/",
+      "desc": "Data validation"
+     }
+    ],
+    "proyecto": [
+     "Semana 9-10: Pipeline CI/CD para entrenamiento automático de modelos",
+     "Semana 11-12: API de predicción escalable con monitoring en tiempo real"
+    ]
+   },
+   {
+    "titulo": "Producción y Escalabilidad",
+    "ini": 13,
+    "fin": 16,
+    "objetivo": "Gestionar modelos en producción a escala empresarial.",
+    "temas": [
+     "Streamlit",
+     "Desarrollo_Web",
+     "Airflow",
+     "Kafka",
+     "Spark",
+     "Terraform"
+    ],
+    "recursos": [
+     {
+      "nombre": "Feast",
+      "url": "https://feast.dev/",
+      "desc": "Feature store"
+     },
+     {
+      "nombre": "Ray",
+      "url": "https://www.ray.io/",
+      "desc": "Distributed ML"
+     },
+     {
+      "nombre": "Metaflow",
+      "url": "https://metaflow.org/",
+      "desc": "ML workflow management"
+     },
+     {
+      "nombre": "Weights & Biases",
+      "url": "https://wandb.ai/",
+      "desc": "Experiment tracking avanzado"
+     },
+     {
+      "nombre": "ZenML",
+      "url": "https://zenml.io/",
+      "desc": "MLOps framework"
+     }
+    ],
+    "proyecto": [
+     "Semana 13-14: Feature store con Feast para servir features en tiempo real",
+     "Semana 15-16: Sistema de reentrenamiento automático con drift detection"
+    ]
+   },
+   {
+    "titulo": "Proyecto Final y Especialización",
+    "ini": 17,
+    "fin": 20,
+    "objetivo": "Integrar todos los conocimientos en un proyecto completo de ML en producción.",
+    "temas": [
+     "Metodologia_Agil",
+     "Roles_en_Datos"
+    ],
+    "recursos": [
+     {
+      "nombre": "ML Design Patterns",
+      "url": "https://www.oreilly.com/library/view/machine-learning-design/9781098115777/",
+      "desc": "Patrones de diseño"
+     },
+     {
+      "nombre": "Awesome Production ML",
+      "url": "https://github.com/EthicalML/awesome-production-machine-learning",
+      "desc": "Recursos MLOps"
+     },
+     {
+      "nombre": "MLOps Community",
+      "url": "https://mlops.community/",
+      "desc": "Comunidad y recursos"
+     }
+    ],
+    "proyecto": [
+     "Plataforma ML completa con:",
+     "Pipeline de datos automatizado",
+     "Entrenamiento continuo con A/B testing",
+     "API de predicción con auto-scaling",
+     "Dashboard de monitoring y observabilidad",
+     "Feature store",
+     "Model registry",
+     "Automated retraining con drift detection",
+     "Documentación completa y tests"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ai-engineer",
+  "titulo": "Ingeniero de IA",
+  "duracion": "24-28 semanas",
+  "nivel": "Avanzado a Experto",
+  "dedicacion": "20-25h/semana",
+  "objetivo": "Convertirte en un Ingeniero de IA capaz de diseñar, desarrollar y desplegar sistemas de inteligencia artificial end-to-end, desde la investigación y prototipado hasta la puesta en producción de modelos avanzados de ML/DL, con foco en escalabilidad, rendimiento y impacto de negocio.",
+  "logros": [
+   "Dominar arquitecturas avanzadas de Deep Learning",
+   "Implementar sistemas de ML en producción",
+   "Desarrollar aplicaciones de IA generativa",
+   "Construir pipelines MLOps robustos",
+   "Optimizar modelos para deployment a escala",
+   "Integrar IA en productos y servicios",
+   "Liderar proyectos de investigación aplicada",
+   "Crear soluciones de IA responsable y ética"
+  ],
+  "fases": [
+   {
+    "titulo": "Fundamentos Sólidos de ML/DL",
+    "ini": 1,
+    "fin": 4,
+    "objetivo": "Establecer bases profundas en machine learning y deep learning.",
+    "temas": [
+     "Python",
+     "Buenas_practicas_Python",
+     "Machine_Learning",
+     "Deep_Learning",
+     "Proyectos_ML",
+     "Bash"
+    ],
+    "recursos": [
+     {
+      "nombre": "TensorFlow Playground",
+      "url": "https://playground.tensorflow.org/",
+      "desc": "Experimentación visual"
+     },
+     {
+      "nombre": "Fast.ai",
+      "url": "https://course.fast.ai",
+      "desc": "Curso práctico avanzado"
+     },
+     {
+      "nombre": "Google Colab",
+      "url": "https://colab.research.google.com/",
+      "desc": "GPU/TPU gratuitas"
+     },
+     {
+      "nombre": "Repositorio de 6 Proyectos de ML",
+      "url": "https://github.com/Jotis86/Machine-Learning",
+      "desc": "Proyectos completos educativos: clasificación, regresión, clustering, series temporales y NLP"
+     }
+    ],
+    "proyecto": [
+     "Semana 1-2: Implementar 5+ algoritmos ML desde cero (sin librerías).",
+     "Semana 3-4: Red neuronal profunda para computer vision con arquitectura custom"
+    ]
+   },
+   {
+    "titulo": "Herramientas y Ecosistema IA",
+    "ini": 5,
+    "fin": 8,
+    "objetivo": "Dominar el stack tecnológico completo para desarrollo de IA.",
+    "temas": [
+     "Herramientas_IA_1",
+     "Herramientas_IA_2",
+     "Python_Analisis_Datos",
+     "APIs"
+    ],
+    "recursos": [
+     {
+      "nombre": "Hugging Face",
+      "url": "https://huggingface.co/",
+      "desc": "Modelos pre-entrenados y transformers"
+     },
+     {
+      "nombre": "Weights & Biases",
+      "url": "https://wandb.ai/",
+      "desc": "Experiment tracking"
+     },
+     {
+      "nombre": "MLflow",
+      "url": "https://mlflow.org/",
+      "desc": "ML lifecycle management"
+     },
+     {
+      "nombre": "Kaggle Learn",
+      "url": "https://www.kaggle.com/learn",
+      "desc": "Competencias avanzadas"
+     }
+    ],
+    "proyecto": [
+     "Semana 5-6: Sistema de NLP con transformers (BERT/GPT fine-tuning)",
+     "Semana 7-8: Computer Vision avanzado con detección de objetos (YOLO/R-CNN)"
+    ]
+   },
+   {
+    "titulo": "IA Generativa y LLMs",
+    "ini": 9,
+    "fin": 12,
+    "objetivo": "Especialización en modelos generativos y large language models.",
+    "temas": [
+     "Web_Scraping",
+     "Limpieza_datos_Python",
+     "LLMs",
+     "Prompt",
+     "RAG"
+    ],
+    "recursos": [
+     {
+      "nombre": "OpenAI API",
+      "url": "https://platform.openai.com/",
+      "desc": "GPT integration"
+     },
+     {
+      "nombre": "LangChain",
+      "url": "https://python.langchain.com/",
+      "desc": "LLM application framework"
+     },
+     {
+      "nombre": "Stable Diffusion",
+      "url": "https://stability.ai/",
+      "desc": "Image generation"
+     },
+     {
+      "nombre": "Anthropic Claude",
+      "url": "https://www.anthropic.com/",
+      "desc": "Advanced AI assistant"
+     }
+    ],
+    "proyecto": [
+     "Semana 9-10: Chatbot avanzado con RAG (Retrieval Augmented Generation)",
+     "Semana 11-12: Sistema de generación de imágenes con fine-tuning"
+    ]
+   },
+   {
+    "titulo": "MLOps y Deployment",
+    "ini": 13,
+    "fin": 16,
+    "objetivo": "Llevar modelos de IA a producción con prácticas DevOps.",
+    "temas": [
+     "Docker",
+     "Kubernetes",
+     "CICD",
+     "Streamlit",
+     "DevOps"
+    ],
+    "recursos": [
+     {
+      "nombre": "Kubeflow",
+      "url": "https://www.kubeflow.org/",
+      "desc": "ML workflows en Kubernetes"
+     },
+     {
+      "nombre": "TensorFlow Serving",
+      "url": "https://www.tensorflow.org/tfx/guide/serving",
+      "desc": "Model serving"
+     },
+     {
+      "nombre": "ONNX",
+      "url": "https://onnx.ai/",
+      "desc": "Model interoperability"
+     }
+    ],
+    "proyecto": [
+     "Semana 13-14: API de ML escalable con auto-scaling y monitoring",
+     "Semana 15-16: Pipeline MLOps completo con A/B testing"
+    ]
+   },
+   {
+    "titulo": "Proyecto Final Enterprise",
+    "ini": 17,
+    "fin": 20,
+    "objetivo": "Crear una solución de IA completa para resolver un problema de negocio real.",
+    "temas": [
+     "Roles_en_Datos",
+     "Metodologia_Agil",
+     "Testing_en_Python"
+    ],
+    "recursos": [],
+    "proyecto": [
+     "Plataforma de IA multi-modal (texto, imagen, audio) para una vertical específica (e.g., salud, finanzas, retail) con interface web, APIs, monitoreo y continuous learning."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "bi-analyst",
+  "titulo": "Analista de Business Intelligence",
+  "duracion": "14-18 semanas",
+  "nivel": "Principiante a Avanzado",
+  "dedicacion": "12-18h/semana",
+  "objetivo": "Convertirte en un Analista de Business Intelligence capaz de transformar datos empresariales en insights estratégicos, crear dashboards ejecutivos impactantes, implementar KPIs que impulsen la toma de decisiones y comunicar hallazgos de manera efectiva a stakeholders de todos los niveles.",
+  "logros": [
+   "Dominar Power BI y Tableau para BI empresarial",
+   "Crear dashboards ejecutivos y operacionales",
+   "Implementar KPIs y métricas de negocio",
+   "Gestionar bases de datos para BI",
+   "Aplicar storytelling con datos",
+   "Automatizar reportes y procesos",
+   "Diseñar arquitecturas de BI escalables",
+   "Construir un portafolio profesional de BI"
+  ],
+  "fases": [
+   {
+    "titulo": "Fundamentos de BI y Python",
+    "ini": 1,
+    "fin": 3,
+    "objetivo": "Establecer bases sólidas en programación y conceptos de Business Intelligence.",
+    "temas": [
+     "Python",
+     "Buenas_practicas_Python",
+     "Python_Analisis_Datos",
+     "Herramientas_Analisis"
+    ],
+    "recursos": [
+     {
+      "nombre": "Real Python",
+      "url": "https://realpython.com",
+      "desc": "Python para análisis empresarial"
+     },
+     {
+      "nombre": "Exercism",
+      "url": "https://exercism.org/",
+      "desc": "Ejercicios prácticos"
+     },
+     {
+      "nombre": "Google Colab",
+      "url": "https://colab.research.google.com/",
+      "desc": "Entorno de desarrollo"
+     }
+    ],
+    "proyecto": [
+     "Semana 1: Scripts de automatización para reportes básicos",
+     "Semana 2: Pipeline de limpieza de datos empresariales",
+     "Semana 3: Dashboard básico con métricas de ventas"
+    ]
+   },
+   {
+    "titulo": "Gestión y Modelado de Datos",
+    "ini": 4,
+    "fin": 6,
+    "objetivo": "Dominar la gestión de datos para proyectos de BI empresarial.",
+    "temas": [
+     "Bases_de_datos",
+     "Obtencion_datos",
+     "Limpieza_datos_Python",
+     "APIs"
+    ],
+    "recursos": [
+     {
+      "nombre": "SQLBolt",
+      "url": "https://sqlbolt.com/",
+      "desc": "SQL avanzado para BI"
+     },
+     {
+      "nombre": "DB-Fiddle",
+      "url": "https://www.db-fiddle.com/",
+      "desc": "Práctica SQL online"
+     },
+     {
+      "nombre": "Kaggle Datasets",
+      "url": "https://www.kaggle.com/datasets",
+      "desc": "Datos empresariales reales"
+     }
+    ],
+    "proyecto": [
+     "Semana 4: Data warehouse dimensional para retail",
+     "Semana 5: ETL automatizado para múltiples fuentes",
+     "Semana 6: Modelo de datos para análisis financiero"
+    ]
+   },
+   {
+    "titulo": "Herramientas de BI Avanzadas",
+    "ini": 7,
+    "fin": 9,
+    "objetivo": "Dominar Power BI y Tableau para crear soluciones empresariales.",
+    "temas": [
+     "PowerBI",
+     "DAX_en_PowerBI",
+     "Tableau",
+     "Herramientas_Visualizacion"
+    ],
+    "recursos": [
+     {
+      "nombre": "Power BI Community",
+      "url": "https://community.powerbi.com/",
+      "desc": "Mejores prácticas"
+     },
+     {
+      "nombre": "Tableau Public",
+      "url": "https://public.tableau.com/",
+      "desc": "Inspiración y aprendizaje"
+     },
+     {
+      "nombre": "Data Viz Project",
+      "url": "https://datavizproject.com/",
+      "desc": "Tipos de visualizaciones"
+     }
+    ],
+    "proyecto": [
+     "Semana 7: Dashboard ejecutivo con Power BI (KPIs financieros)",
+     "Semana 8: Análisis de ventas interactivo en Tableau",
+     "Semana 9: Cuadro de mando integral (Balanced Scorecard)"
+    ]
+   },
+   {
+    "titulo": "Visualización y Storytelling",
+    "ini": 10,
+    "fin": 12,
+    "objetivo": "Comunicar insights de manera efectiva y crear narrativas con datos.",
+    "temas": [
+     "Visualizacion_Python",
+     "Tipos_graficos",
+     "Storytelling"
+    ],
+    "recursos": [
+     {
+      "nombre": "ColorBrewer",
+      "url": "https://colorbrewer2.org/",
+      "desc": "Paletas profesionales"
+     },
+     {
+      "nombre": "From Data to Viz",
+      "url": "https://www.data-to-viz.com",
+      "desc": "Guía de visualizaciones"
+     },
+     {
+      "nombre": "Storytelling with Data",
+      "url": "https://www.storytellingwithdata.com/",
+      "desc": "Blog especializado"
+     }
+    ],
+    "proyecto": [
+     "Semana 10: Informe ejecutivo con storytelling avanzado",
+     "Semana 11: Dashboard mobile-first para directivos",
+     "Semana 12: Presentación interactiva para board de directores"
+    ]
+   },
+   {
+    "titulo": "Automatización y Metodologías",
+    "ini": 13,
+    "fin": 14,
+    "objetivo": "Implementar procesos automatizados y metodologías ágiles para BI.",
+    "temas": [
+     "Automatizacion_Python",
+     "Airflow",
+     "Metodologia_Agil",
+     "Roles_en_Datos"
+    ],
+    "recursos": [
+     {
+      "nombre": "Microsoft Power Automate",
+      "url": "https://powerautomate.microsoft.com/",
+      "desc": "Automatización workflow"
+     },
+     {
+      "nombre": "Tableau Prep",
+      "url": "https://www.tableau.com/products/prep",
+      "desc": "Preparación de datos"
+     },
+     {
+      "nombre": "GitHub Actions",
+      "url": "https://github.com/features/actions",
+      "desc": "CI/CD para reportes"
+     }
+    ],
+    "proyecto": [
+     "Plataforma de BI completa con reportes automatizados, alertas inteligentes y dashboards self-service para diferentes departamentos de una empresa."
+    ]
+   }
+  ]
+ }
+]

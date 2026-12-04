@@ -1,0 +1,60 @@
+---
+titulo: Python desde cero
+resumen: Variables, listas, condiciones y funciones, aplicadas a una lista de canciones.
+tema: Programación
+orden: 1
+color: amarillo
+ampliar:
+  - { nombre: Tutorial oficial de Python, url: "https://docs.python.org/es/3/tutorial/", desc: "Para profundizar en cada concepto, en español." }
+  - { nombre: Aprende con Alf, url: "https://aprendeconalf.es/", desc: "Más ejercicios resueltos, en español." }
+  - { nombre: Exercism, url: "https://exercism.org/tracks/python", desc: "Retos de Python ordenados por dificultad, en inglés." }
+---
+import RetoPython from '../../components/RetoPython.tsx';
+import Quiz from '../../components/Quiz.tsx';
+import * as r from '../../retos/python.ts';
+
+Un programa es una lista de instrucciones que el ordenador sigue en orden. Aquí vas a escribirlas tú: cada bloque de código se puede editar y ejecutar. La primera vez tarda unos segundos, porque se descarga Python en tu navegador.
+
+<RetoPython reto={r.ejemplo} client:visible />
+
+Cambia el nombre de la canción y vuelve a ejecutar.
+
+## Guarda datos en variables
+
+Una variable es un nombre para un valor. Se crea con `=`, y el valor puede ser un texto (entre comillas) o un número (sin ellas).
+
+La `f` delante de un texto permite meter variables dentro, entre llaves. Con los números puedes usar `+`, `-`, `*` y `/`, y también dos operadores menos conocidos: `//` divide sin decimales y `%` devuelve el resto.
+
+<RetoPython reto={r.minutos} client:visible />
+
+## Repite con listas y bucles
+
+Una lista guarda varios valores en orden, entre corchetes. El bucle `for` la recorre y ejecuta el bloque sangrado una vez por elemento.
+
+La sangría importa: los cuatro espacios indican qué líneas están dentro del bucle.
+
+<RetoPython reto={r.total} client:visible />
+
+<Quiz q={r.quizLista} client:visible />
+
+## Decide con condiciones
+
+`if` ejecuta un bloque solo cuando se cumple una condición. Para comparar tienes `>`, `<`, `>=`, `<=`, `==` (igual) y `!=` (distinto).
+
+Un solo `=` guarda un valor y dos `==` comparan. Confundirlos es uno de los errores más habituales al empezar.
+
+<RetoPython reto={r.largas} client:visible />
+
+## Reutiliza con funciones
+
+Una función pone nombre a un trozo de código para usarlo tantas veces como quieras. Recibe datos entre paréntesis y devuelve un resultado con `return`.
+
+<RetoPython reto={r.formato} client:visible />
+
+<Quiz q={r.quizReturn} client:visible />
+
+## Cuenta con diccionarios
+
+Un diccionario relaciona claves con valores, como `{"pop": 3}`. Sirve para buscar por nombre en lugar de por posición, y es la herramienta natural para contar cosas.
+
+<RetoPython reto={r.generos} client:visible />

@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import Cerebro from '../components/Cerebro.astro';
+import Lecciones from '../components/Lecciones.astro';
+---
+<Base descripcion="Mira cómo funciona la inteligencia artificial por dentro, paso a paso. En español y gratis.">
+  <section class="apertura portada"><div class="ancho">
+    <div>
+      <h1>Mira cómo piensa la IA por dentro</h1>
+      <p>LLM, RAG y machine learning, de la idea a producción. Con gráficos que puedes tocar, en español y gratis.</p>
+      <a class="boton" href="/lecciones/llm">Empezar por el LLM</a>
+    </div>
+    <Cerebro />
+  </div></section>
+  <section class="ancho bloque" id="lecciones"><h2>¿Qué quieres entender?</h2><Lecciones /></section>
+</Base>
+<style>
+  .portada .ancho { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
+  .portada h1 { font-size: clamp(2.8rem, 6vw, 5rem); }
+  .portada .boton { margin-top: 2rem; }
+  .bloque { margin-top: clamp(2.8rem, 5vw, 4rem); display: grid; gap: 1.8rem; }
+  @media (max-width: 800px) { .portada .ancho { grid-template-columns: minmax(0, 1fr); } }
+</style>

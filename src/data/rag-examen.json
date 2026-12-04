@@ -1,0 +1,178 @@
+{
+ "contrato": [
+  "El contrato tiene una duración de un año y se prorroga automáticamente hasta un máximo de cinco.",
+  "La renta mensual es de 850 euros y se paga dentro de los siete primeros días de cada mes.",
+  "El inquilino entrega una fianza de 850 euros, que se devolverá en el plazo de un mes desde la entrega de las llaves.",
+  "El inquilino puede marcharse a partir del sexto mes si avisa con 30 días de antelación.",
+  "Los gastos de comunidad y el impuesto de bienes inmuebles corren a cargo del propietario.",
+  "El agua, la luz, el gas e internet los paga el inquilino.",
+  "Las pequeñas reparaciones por el uso diario corresponden al inquilino; las averías de la caldera, al propietario.",
+  "No se permiten obras sin el permiso escrito del propietario.",
+  "Se admite un gato o un perro pequeño, siempre que no cause molestias a los vecinos.",
+  "Está prohibido subarrendar la vivienda o alquilarla a turistas."
+ ],
+ "examen": [
+  {
+   "pregunta": "¿Con cuánto tiempo tengo que avisar si me voy?",
+   "frase": "El inquilino puede marcharse a partir del sexto mes si avisa con 30 días de antelación.",
+   "minilm": 1,
+   "e5": 1,
+   "palabras": 0
+  },
+  {
+   "pregunta": "¿Puedo tener mascota?",
+   "frase": "Se admite un gato o un perro pequeño, siempre que no cause molestias a los vecinos.",
+   "minilm": 1,
+   "e5": 1,
+   "palabras": 0
+  },
+  {
+   "pregunta": "¿Quién paga si se rompe la calefacción?",
+   "frase": "Las pequeñas reparaciones por el uso diario corresponden al inquilino; las averías de la caldera, al propietario.",
+   "minilm": 2,
+   "e5": 2,
+   "palabras": 0
+  },
+  {
+   "pregunta": "¿Cuándo me devuelven el depósito?",
+   "frase": "El inquilino entrega una fianza de 850 euros, que se devolverá en el plazo de un mes desde la entrega de las llaves.",
+   "minilm": 1,
+   "e5": 1,
+   "palabras": 0
+  },
+  {
+   "pregunta": "¿Puedo poner el piso en Airbnb?",
+   "frase": "Está prohibido subarrendar la vivienda o alquilarla a turistas.",
+   "minilm": 1,
+   "e5": 1,
+   "palabras": 0
+  },
+  {
+   "pregunta": "¿Cuánto cuesta al mes?",
+   "frase": "La renta mensual es de 850 euros y se paga dentro de los siete primeros días de cada mes.",
+   "minilm": 1,
+   "e5": 1,
+   "palabras": 3
+  },
+  {
+   "pregunta": "¿Puedo tirar un tabique?",
+   "frase": "No se permiten obras sin el permiso escrito del propietario.",
+   "minilm": 7,
+   "e5": 3,
+   "palabras": 0
+  },
+  {
+   "pregunta": "¿La factura de la electricidad es cosa mía?",
+   "frase": "El agua, la luz, el gas e internet los paga el inquilino.",
+   "minilm": 1,
+   "e5": 1,
+   "palabras": 0
+  },
+  {
+   "pregunta": "¿Por qué las plantas son verdes?",
+   "frase": "Ocurre en los cloroplastos, que contienen la clorofila y dan a las hojas su color verde.",
+   "minilm": 1,
+   "e5": 1,
+   "palabras": 0
+  },
+  {
+   "pregunta": "¿Por dónde entra el CO2?",
+   "frase": "La planta absorbe dióxido de carbono por los estomas de las hojas.",
+   "minilm": 1,
+   "e5": 1,
+   "palabras": 0
+  },
+  {
+   "pregunta": "¿Qué gas expulsan las plantas?",
+   "frase": "Como resultado se libera oxígeno a la atmósfera.",
+   "minilm": 2,
+   "e5": 3,
+   "palabras": 0
+  },
+  {
+   "pregunta": "¿Cómo se fabrica el azúcar?",
+   "frase": "La fase oscura, o ciclo de Calvin, fabrica glucosa a partir del dióxido de carbono.",
+   "minilm": 1,
+   "e5": 1,
+   "palabras": 1
+  },
+  {
+   "pregunta": "¿Qué pasa en invierno?",
+   "frase": "Con poca luz o mucho frío, el proceso se vuelve más lento.",
+   "minilm": 1,
+   "e5": 3,
+   "palabras": 0
+  },
+  {
+   "pregunta": "¿Para qué sirven las raíces?",
+   "frase": "Las raíces toman el agua y las sales minerales del suelo.",
+   "minilm": 1,
+   "e5": 1,
+   "palabras": 1
+  },
+  {
+   "pregunta": "¿Cuántos huevos necesito?",
+   "frase": "Bate seis huevos con una pizca de sal.",
+   "minilm": 1,
+   "e5": 1,
+   "palabras": 1
+  },
+  {
+   "pregunta": "¿La puedo guardar para mañana?",
+   "frase": "Se conserva un día en la nevera, bien tapada.",
+   "minilm": 1,
+   "e5": 1,
+   "palabras": 0
+  },
+  {
+   "pregunta": "¿Cómo hago que quede poco hecha por dentro?",
+   "frase": "Cuaja la tortilla dos minutos por cada lado si te gusta jugosa.",
+   "minilm": 3,
+   "e5": 7,
+   "palabras": 0
+  },
+  {
+   "pregunta": "¿Lleva cebolla?",
+   "frase": "Para la versión con cebolla, póchala aparte hasta que esté dorada.",
+   "minilm": 1,
+   "e5": 1,
+   "palabras": 1
+  },
+  {
+   "pregunta": "¿Cuánto tiempo se cocinan las patatas?",
+   "frase": "Fríelas a fuego suave durante 20 minutos en abundante aceite de oliva.",
+   "minilm": 5,
+   "e5": 3,
+   "palabras": 0
+  }
+ ],
+ "parecidos": {
+  "con": [
+   0.23,
+   0.28,
+   0.31,
+   0.32,
+   0.39,
+   0.41,
+   0.43,
+   0.45,
+   0.53,
+   0.54,
+   0.55,
+   0.57,
+   0.59,
+   0.65,
+   0.65,
+   0.66,
+   0.68,
+   0.69,
+   0.69
+  ],
+  "sin": [
+   0.16,
+   0.22,
+   0.25,
+   0.32
+  ]
+ }
+}

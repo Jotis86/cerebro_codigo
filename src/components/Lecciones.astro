@@ -1,0 +1,26 @@
+---
+import { getCollection } from 'astro:content';
+import Arte from './Arte.astro';
+const lecciones = (await getCollection('lecciones', ({ data }) => data.formato === 'escena')).sort((a, b) => a.data.orden - b.data.orden);
+---
+<ul>
+  {lecciones.map(({ id, data }) => (
+    <li>
+      <a href={`/lecciones/${id}`} style={`background:var(--${data.color})`}>
+        <Arte leccion={id} />
+        <h3>{data.titulo}</h3>
+        <p>{data.resumen}</p>
+      </a>
+    </li>
+  ))}
+</ul>
+<style>
+  ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1.4rem; }
+  a { display: block; height: 100%; padding: 1.8rem 2rem 2.2rem; border-radius: 28px; color: var(--noche); text-decoration: none; }
+  a :global(svg) { transition: transform .25s; }
+  a:hover :global(svg) { transform: translateY(-6px); }
+  a:hover h3 { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: .14em; }
+  h3 { margin-top: 1rem; font-size: clamp(1.6rem, 2.2vw, 2rem); }
+  p { margin-top: .7rem; }
+  @media (prefers-reduced-motion: reduce) { a:hover :global(svg) { transform: none; } }
+</style>

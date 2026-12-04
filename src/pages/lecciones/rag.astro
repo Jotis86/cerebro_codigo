@@ -1,0 +1,11 @@
+---
+import { getEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Cerebro from '../../components/Cerebro.astro';
+import LeccionRag from '../../components/LeccionRag';
+const { data } = (await getEntry('lecciones', 'rag'))!;
+---
+<Base titulo={data.titulo} descripcion={data.resumen} app>
+  <h1 class="oculto">{data.titulo}</h1>
+  <LeccionRag ampliar={data.ampliar} client:load><Cerebro slot="cerebro" /></LeccionRag>
+</Base>

@@ -1,0 +1,49 @@
+.esc-lienzo > .grafico { width: 100%; height: 100%; }
+.grafico text { fill: var(--suave); font: 500 18px var(--texto); }
+.grafico .eje { fill: var(--tinta); font: 700 19px var(--display); }
+.movil .grafico text { font-size: 14px; }
+.movil .grafico .eje { font-size: 15px; }
+.grafico .fondo { fill: var(--bg); }
+.grafico .rejilla { stroke: var(--linea); stroke-width: 1.5; }
+.modelo { fill: none; stroke: var(--boton); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; transition: opacity .5s; }
+.movil .modelo { stroke-width: 5; }
+.cuadrado { fill: var(--coral); fill-opacity: .42; transition: opacity .6s; }
+.fallo { stroke: var(--coral); stroke-width: 5; transition: opacity .4s; }
+.guia { fill: none; stroke: var(--tinta); stroke-width: 4; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.2s .3s; }
+.guia.si { stroke-dashoffset: 0; }
+
+.alumno { display: grid; place-items: center; overflow: hidden; background: var(--menta); color: var(--noche); border-radius: 22px; }
+.alumno > * { grid-area: 1 / 1; transition: opacity .3s; }
+.alumno svg { width: 62%; height: 58%; align-self: start; margin-top: 9%; fill: var(--noche); }
+.alumno svg circle { fill: #fff; }
+.alumno span { align-self: end; margin-bottom: 7%; font-size: 19px; text-align: center; white-space: nowrap; }
+.alumno b { margin-left: 10px; font: 800 21px/1 var(--display); }
+.movil .alumno { border-radius: 16px; }
+.movil .alumno span { font-size: 15px; }
+.movil .alumno b { display: block; margin: 3px 0 0; font-size: 16px; }
+.alumno.punto { border-radius: 50%; border: 3px solid var(--noche); }
+.alumno.punto > * { opacity: 0; }
+
+.noa { display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; padding: 0 22px; overflow: hidden; border-radius: 26px; background: var(--amarillo); color: var(--noche); font: 800 24px/1.2 var(--display); text-align: center; }
+.movil .noa { font-size: 19px; }
+.noa > * { grid-area: 1 / 1; transition: opacity .3s; white-space: nowrap; }
+.noa:not(.corta) .larga { white-space: normal; }
+.noa .breve, .noa.corta .larga { opacity: 0; }
+.noa.corta { border-radius: 99px; padding: 0; font-size: 18px; }
+.movil .noa.corta { font-size: 14px; }
+.noa.corta .breve { opacity: 1; }
+
+.nuevo { border: 3px solid var(--noche); border-radius: 5px; background: var(--amarillo); }
+.medidor { display: flex; align-items: center; justify-content: space-between; padding: 0 18px; border-radius: 14px; background: var(--coral); color: var(--noche); font-size: 18px; font-variant-numeric: tabular-nums; }
+.medidor.examen { background: var(--amarillo); }
+.medidor b { font: 800 22px var(--display); }
+.movil .medidor { padding: 0 12px; font-size: 14px; border-radius: 11px; }
+.movil .medidor b { font-size: 17px; }
+
+.valle { border-radius: 20px; background: var(--codigo); }
+.valle svg { width: 100%; height: 100%; }
+.valle path { fill: none; stroke: var(--lila); stroke-width: 5; stroke-linecap: round; }
+.valle text { fill: #fff; font: 700 18px var(--display); }
+.movil .valle text { font-size: 14px; }
+.valle .huella { fill: var(--amarillo); opacity: .55; }
+.valle .bola { fill: var(--amarillo); transition: transform .3s; }
