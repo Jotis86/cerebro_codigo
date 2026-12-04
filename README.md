@@ -1,5 +1,7 @@
 # Cerebro y Código
 
+**Web: [cerebrocodigo.vercel.app](https://cerebrocodigo.vercel.app)**
+
 Tres lecciones para entender la IA por dentro: **LLM**, **RAG** y **machine learning**. Cada página explica una idea y tiene un gráfico, casi siempre interactivo.
 
 ![Portada](docs/portada.png)
